@@ -1,0 +1,35 @@
+[
+    {
+        "time": "2026-12-06 02:59",
+        "user": "sama",
+        "match": "Реал Мадрид - Барселона",
+        "pick": "П1",
+        "odd": 2.1,
+        "stake": 50.0,
+        "score": "1:2",
+        "source": "AI Simulator (Offline)",
+        "status": "НЕ ЗАШЛА (-50.00 AZN)"
+    },
+    {
+        "time": "2026-12-06 03:18",
+        "user": "agayev",
+        "match": "Реал Мадрид - Барселона",
+        "pick": "П1",
+        "odd": 2.1,
+        "stake": 50.0,
+        "score": "1:0",
+        "source": "AI Simulator (Offline)",
+        "status": "ЗАШЛА (+105.00 AZN)"
+    },
+    {
+        "time": "2026-12-06 03:23",
+        "user": "agayev",
+        "match": "Сабах - Карабах",
+        "pick": "X",
+        "odd": 3.5,
+        "stake": 50.0,
+        "score": "1:3",
+        "source": "AI Simulator (Offline)",
+        "status": "НЕ ЗАШЛА (-50.00 AZN)"
+    }
+]

@@ -1,0 +1,32 @@
+{
+    "sama": {
+        "password": "123456",
+        "role": "user",
+        "balance": 950.0
+    },
+    "Farhad123": {
+        "password": "stepit",
+        "role": "admin",
+        "balance": 1000.0
+    },
+    "farhad": {
+        "password": "1234",
+        "role": "user",
+        "balance": 1000.0
+    },
+    "agayev": {
+        "password": "agayev22",
+        "role": "user",
+        "balance": 1005.0
+    },
+    "omar": {
+        "password": "omar44",
+        "role": "user",
+        "balance": 1000.0
+    },
+    "faxo": {
+        "password": "123456",
+        "role": "admin",
+        "balance": 1000.0
+    }
+}
